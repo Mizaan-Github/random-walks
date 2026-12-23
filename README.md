@@ -8,6 +8,8 @@ Teacher: Christophe Oguey
 
 Flies move at random between five rooms arranged in a ring. The wider a door, the more likely a fly is to take it. How many flies end up in each room?
 
+![Left, the five rooms. Right, the number of flies in each room settles over time](assets/walks.png)
+
 ## What it does
 
 * Builds the transition matrix of the Markov chain from the widths of the doors.
