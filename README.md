@@ -4,7 +4,7 @@
 Mizaan Katchera and Djilani Tliba · CY Cergy Paris Université · October 2022
 Teacher: Christophe Oguey
 
-[Report (PDF, English)](report/report.pdf) · [Code](random_walks.py) · [Original files (French)](original-fr)
+[Report (PDF)](report/report.pdf) · [Code](random_walks.py)
 
 Flies move at random between five rooms arranged in a ring. The wider a door, the more likely a fly is to take it. How many flies end up in each room?
 
@@ -28,4 +28,4 @@ pip install numpy matplotlib
 python random_walks.py
 ```
 
-The original French files are in [`original-fr/`](original-fr). The text and the code comments were translated in 2026 and the work itself is unchanged.
+Translated from French in 2026. The work itself is unchanged.
